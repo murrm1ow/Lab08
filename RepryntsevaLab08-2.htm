@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Глобальні таблиці стилів — Репринцева Анастасія</title>
+    <meta charset="UTF-8">
+
+    <style type="text/css">
+        /* Стилі для всієї сторінки */
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 14pt;
+            color: #1A1A2E;
+            background-color: #F0F8FF;
+            margin: 20px;
+        }
+
+        /* Стиль усіх абзаців */
+        p {
+            font-size: 14pt;
+            font-style: italic;
+            color: #333333;
+            text-align: justify;
+            text-indent: 30px;
+            line-height: 1.5;
+            margin-bottom: 12px;
+        }
+
+        /* Стиль усіх блоків div */
+        div {
+            font-family: 'Times New Roman', serif;
+            font-size: 13pt;
+            color: #2E4053;
+            background-color: #FFFFFF;
+            border: 1px solid #008080;
+            padding: 10px;
+            margin: 10px 0;
+            text-align: justify;
+        }
+
+        /* Стилі заголовків */
+        h1 {
+            color: darkred;
+            text-align: center;
+            font-size: 28pt;
+            font-weight: bold;
+        }
+
+        h2 {
+            color: #2E4053;
+            font-size: 20pt;
+            border-bottom: 2px solid #008080;
+        }
+
+        /* Стилі посилань */
+        a {
+            color: #008080;
+            text-decoration: underline;
+        }
+
+        a:visited {
+            color: #800080;
+        }
+
+        a:hover {
+            color: red;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Глобальні таблиці стилів</h1>
+
+    <p>
+        Цей документ демонструє використання глобальної таблиці стилів, яка розміщена
+        у заголовку документа в контейнері style. Усі абзаци на цій сторінці автоматично
+        набувають курсивного накреслення, вирівнювання по ширині та відступу першого рядка.
+    </p>
+
+    <div>
+        <h2>Розділ 1. Що таке CSS</h2>
+        <p>
+            CSS (Cascading Style Sheets) — каскадні таблиці стилів — це мова опису
+            зовнішнього вигляду документа. Вона дозволяє відокремити зміст сторінки
+            від її оформлення та керувати стилями централізовано.
+        </p>
+    </div>
+
+    <div>
+        <h2>Розділ 2. Способи підключення стилів</h2>
+        <p>
+            Існує чотири основні способи: внутрішні (inline) стилі, глобальні стилі
+            в контейнері style, зовнішні зв'язані таблиці через тег link та імпортовані
+            таблиці за допомогою директиви @import.
+        </p>
+    </div>
+
+    <div>
+        <h2>Розділ 3. Корисні посилання</h2>
+        <p>
+            Детальніше про CSS можна дізнатися на
+            <a href="https://developer.mozilla.org/uk/" target="_blank">MDN Web Docs</a>
+            або на <a href="https://www.w3schools.com/css/" target="_blank">W3Schools</a>.
+        </p>
+    </div>
+
+</body>
+</html>
